@@ -6,6 +6,30 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>IPA Сейф</title>
         <item>
+            <title>0.5.0</title>
+            <pubDate>Tue, 08 Dec 2026 22:25:09 +0300</pubDate>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# IPA Сейф 0.5.0
+
+Публичная тестовая версия. Новая функция прошивки ещё не проверена на реальном iPhone. Перед использованием сохрани отдельную резервную копию данных.
+
+## Что нового
+
+- Раздел «Прошивка iOS»: выбор подключённого iPhone и официального файла IPSW на Mac.
+- «Обновить с сохранением данных»: проверка совместимости; понижение версии и автоматический переход к стиранию запрещены.
+- «Восстановить со стиранием»: отдельное подтверждение устройства и ввод слова «СТЕРЕТЬ». Все данные iPhone удаляются.
+- Проверка модели, ECID, BuildManifest, SHA-256 файла и свободного места перед запуском. Отображение этапов операции.
+- Инструменты прошивки включены в установщик для Intel и Apple Silicon, macOS 14+.
+
+Для обновления с сохранением данных iPhone должен быть загружен в обычном режиме. Из Recovery / DFU пока доступно восстановление со стиранием. Apple должна подписывать выбранный IPSW; блокировка активации остаётся. Сохранение данных при сбое не гарантируется.
+
+Во время прошивки не отключай кабель, не закрывай крышку Mac и не завершай программу принудительно.
+]]></description>
+            <enclosure url="https://github.com/semen9559-debug/ipasafe-updates/releases/download/v0.5.0-14/IPASafe-0.5.0-14.zip" length="114267785" type="application/octet-stream" sparkle:edSignature="1gbNml8J8HX5N6moTCJwUCcI6T1mUxnzpBDUUlEbNgCbneIPDB1o+EgF4ehDgEhjVHo+9oCOA8xjxUsT6bUGBw=="/>
+        </item>
+        <item>
             <title>0.4.4</title>
             <pubDate>Fri, 20 Nov 2026 22:28:00 +0300</pubDate>
             <sparkle:version>13</sparkle:version>
@@ -40,25 +64,9 @@ macOS 14+, Intel и Apple Silicon.
 ]]></description>
             <enclosure url="https://github.com/semen9559-debug/ipasafe-updates/releases/download/v0.4.3-12/IPASafe-0.4.3-12.zip" length="112874644" type="application/octet-stream" sparkle:edSignature="ItRbRdaMhQy3PFHQqnHjOLAnENRoH4F+tvxsZPo7x2EJoarqwbcYyraChMiWYuzuKDuPQPC2vL7j9cf08g8+CA=="/>
         </item>
-        <item>
-            <title>0.4.2</title>
-            <pubDate>Mon, 09 Nov 2026 17:43:53 +0300</pubDate>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# IPA Сейф 0.4.2
-
-- Исправлен вход в Apple Account: обновлён движок и добавлено актуальное подтверждение устройства Apple.
-- Ускорена первая подготовка компонентов авторизации; ранее проверенные файлы используются из кэша.
-- Вход и выход остаются внутри приложения. Пароль Apple не сохраняется, сессия хранится в Связке ключей Mac.
-
-Требуется macOS 14 или новее. Поддерживаются Intel и Apple Silicon.
-]]></description>
-            <enclosure url="https://github.com/semen9559-debug/ipasafe-updates/releases/download/v0.4.2-11/IPASafe-0.4.2-11.zip" length="112860849" type="application/octet-stream" sparkle:edSignature="joL7zX/is+R8lkloCmz1JF0AISN9b+l6MFzw9zcN6ZV/Nl43W76w82NOxsXtQHlDvZwuXuo4dsSVxW2v23yiAw=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: IGRgXGsPFw+HS+dIyEOC/lC48vBauEGkcnqlIrMNTjai7cFdu3TJ+Wlfmx63GWr33Ui1iI8oU4YDub0GPW0NBQ==
-length: 5043
+edSignature: eadHWQv+YOMxFhKzQbWqmi/lDPBUjnci5qKYlcBxis5UPOWDX4fhbhIsrrZVny1NlIW84stgk5y2GWOEpNjABA==
+length: 6220
 -->
