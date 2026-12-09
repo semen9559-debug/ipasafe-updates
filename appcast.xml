@@ -6,6 +6,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>IPA Сейф</title>
         <item>
+            <title>0.5.2</title>
+            <pubDate>Wed, 09 Dec 2026 18:41:51 +0300</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# IPA Сейф 0.5.2
+
+- Добавлена закреплённая строка скачивания прошивки в нижней части окна.
+- Видны полоса прогресса, процент, скачанный объём и размер файла.
+- Строка остаётся на экране при прокрутке и переходе между разделами.
+- Из неё можно поставить загрузку на паузу, продолжить её или вернуться к прошивке.
+- Отдельно показываются проверка целостности и завершение скачивания. После паузы прогресс остаётся видимым; готовый файл можно показать в Finder.
+
+Обновление не запускает прошивку устройства. Если сейчас скачивается IPSW, перед установкой обновления нажми «Приостановить»; после перезапуска можно продолжить тот же файл.
+]]></description>
+            <enclosure url="https://github.com/semen9559-debug/ipasafe-updates/releases/download/v0.5.2-16/IPASafe-0.5.2-16.zip" length="114448766" type="application/octet-stream" sparkle:edSignature="p3lIVZgLmgSDaSswjjpTJMDUe0Nbgih5rbQuEfVt+1uvz/VPAvisOd3Zu8h8tFYtQE/NF1fLCyWzDdukOOgsAQ=="/>
+        </item>
+        <item>
             <title>0.5.1</title>
             <pubDate>Wed, 09 Dec 2026 16:26:30 +0300</pubDate>
             <sparkle:version>15</sparkle:version>
@@ -49,27 +67,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/semen9559-debug/ipasafe-updates/releases/download/v0.5.0-14/IPASafe-0.5.0-14.zip" length="114267785" type="application/octet-stream" sparkle:edSignature="1gbNml8J8HX5N6moTCJwUCcI6T1mUxnzpBDUUlEbNgCbneIPDB1o+EgF4ehDgEhjVHo+9oCOA8xjxUsT6bUGBw=="/>
         </item>
-        <item>
-            <title>0.4.4</title>
-            <pubDate>Fri, 20 Nov 2026 22:28:00 +0300</pubDate>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>0.4.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# IPA Сейф 0.4.4
-
-- Во вкладке iPhone теперь отображаются сгруженные приложения — те, что имеют облачко на телефоне.
-- Пометка «Сгружено» помогает отличить их от установленных.
-- Сгруженные приложения можно сохранять по одному и выбирать для массовой загрузки. Сохранившиеся App Store ID и ID версии используются автоматически.
-
-IPA скачивается с серверов Apple. Для удалённых из App Store приложений доступность файла и нужной версии не гарантируется.
-
-macOS 14+, Intel и Apple Silicon.
-]]></description>
-            <enclosure url="https://github.com/semen9559-debug/ipasafe-updates/releases/download/v0.4.4-13/IPASafe-0.4.4-13.zip" length="112884745" type="application/octet-stream" sparkle:edSignature="fHLohFm79YD55EHma8C7ioh/Gclu4H1RdPyyclM/QFMIuEM18wqTVcIT+DNvdcitIzfQyb9/sRU7RTtVPterCg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: bUgAkKx9klILYKcd3n4uyIKG8PTwCTF3nwUnDPsRPkm2vYN+yI6Ua+acAuHIvtELQg9PBR5lsKuwRWCrsCNtBw==
-length: 7061
+edSignature: OJ5XDd3wrvqDshQCHPWl+SlYkJzONjcuES5yjvhN/tiCwN84lyDBxmrzyQgvw76uEpoU1glvsJfL97aXJU6lCA==
+length: 7378
 -->
