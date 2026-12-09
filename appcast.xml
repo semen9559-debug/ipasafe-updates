@@ -6,6 +6,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>IPA Сейф</title>
         <item>
+            <title>0.5.1</title>
+            <pubDate>Wed, 09 Dec 2026 16:26:30 +0300</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# IPA Сейф 0.5.1
+
+- Добавлена поддержка iPad в разделе «Прошивка», включая распознавание в Recovery / DFU.
+- Прошивку теперь можно скачать прямо в приложении: список доступных версий для выбранной модели, размер, прогресс и папка файлов.
+- Есть приостановка и продолжение загрузки после обрыва соединения или перезапуска. Если сервер не поддерживает докачку, файл скачивается заново.
+- IPSW загружается с серверов Apple. Перед использованием проверяются контрольная сумма, размер и содержимое прошивки.
+- Для iPad отображается iPadOS. Локальный IPSW по-прежнему можно выбрать с Mac.
+
+Скачивание не запускает прошивку автоматически. Для сохранения данных устройство должно быть загружено в обычном режиме; понижение версии запрещено. Восстановление со стиранием полностью удаляет данные и требует отдельного подтверждения. Сначала сохрани резервную копию.
+
+Распознавание подключённого iPad в Recovery и реальная докачка проверены. Полное восстановление iPad новой версией пока не проверено; функции прошивки продолжают публичное тестирование.
+]]></description>
+            <enclosure url="https://github.com/semen9559-debug/ipasafe-updates/releases/download/v0.5.1-15/IPASafe-0.5.1-15.zip" length="114404654" type="application/octet-stream" sparkle:edSignature="/0hpVqjAwPkY7BpbHtd2py/RJdjfSMqtgD62FUP9f2drS1yxxrc+ynDbo0PKKMTKZXp7is77xqe1HJk+RO90CQ=="/>
+        </item>
+        <item>
             <title>0.5.0</title>
             <pubDate>Tue, 08 Dec 2026 22:25:09 +0300</pubDate>
             <sparkle:version>14</sparkle:version>
@@ -47,26 +67,9 @@ macOS 14+, Intel и Apple Silicon.
 ]]></description>
             <enclosure url="https://github.com/semen9559-debug/ipasafe-updates/releases/download/v0.4.4-13/IPASafe-0.4.4-13.zip" length="112884745" type="application/octet-stream" sparkle:edSignature="fHLohFm79YD55EHma8C7ioh/Gclu4H1RdPyyclM/QFMIuEM18wqTVcIT+DNvdcitIzfQyb9/sRU7RTtVPterCg=="/>
         </item>
-        <item>
-            <title>0.4.3</title>
-            <pubDate>Fri, 20 Nov 2026 20:42:33 +0300</pubDate>
-            <sparkle:version>12</sparkle:version>
-            <sparkle:shortVersionString>0.4.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# IPA Сейф 0.4.3
-
-- Повторный запрос кода Apple Account прямо в окне входа; между запросами — пауза в минуту.
-- Подсказка «Код не приходит?» с доступными способами получения кода через Apple. Прямой запрос SMS в этом способе входа не поддерживается.
-- Массовый выбор приложений во вкладке iPhone: отметки, выбор показанных результатов и загрузка выбранных IPA одной кнопкой.
-- Последовательная очередь с общим прогрессом, отменой и итоговым отчётом. Ошибка отдельного приложения не мешает сохранить остальные; ограничения доступа останавливают очередь.
-
-macOS 14+, Intel и Apple Silicon.
-]]></description>
-            <enclosure url="https://github.com/semen9559-debug/ipasafe-updates/releases/download/v0.4.3-12/IPASafe-0.4.3-12.zip" length="112874644" type="application/octet-stream" sparkle:edSignature="ItRbRdaMhQy3PFHQqnHjOLAnENRoH4F+tvxsZPo7x2EJoarqwbcYyraChMiWYuzuKDuPQPC2vL7j9cf08g8+CA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: eadHWQv+YOMxFhKzQbWqmi/lDPBUjnci5qKYlcBxis5UPOWDX4fhbhIsrrZVny1NlIW84stgk5y2GWOEpNjABA==
-length: 6220
+edSignature: bUgAkKx9klILYKcd3n4uyIKG8PTwCTF3nwUnDPsRPkm2vYN+yI6Ua+acAuHIvtELQg9PBR5lsKuwRWCrsCNtBw==
+length: 7061
 -->
